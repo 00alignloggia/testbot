@@ -1,0 +1,1 @@
+(()=>{function _0x1(s,r=document){let e=r.querySelector(s);if(e)return e;for(const n of r.querySelectorAll('*'))if(n.shadowRoot){let t=_0x1(s,n.shadowRoot);if(t)return t}return null}_0x1('[data-option-action="character"]')?.click()})();
